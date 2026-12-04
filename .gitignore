@@ -1,0 +1,6 @@
+*.o
+cloudserver
+cloudclient
+storage/
+*.log
+.DS_Store
